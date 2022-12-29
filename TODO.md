@@ -2,10 +2,12 @@
   * ~~show list of elements from service~~
   * style contacts list
   * use rxjs in service
+    * add async loader
 * Build out profile page
   * click on contact and route to page
   * show user info
   * style user page
+  * async loader
 * Build out header bar
   * add profile settings/info
   * add new contacts search
